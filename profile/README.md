@@ -1,16 +1,16 @@
-<p align="left">
-  <img src="https://github.com/VoicyOS.png" width="72" alt="VoicyOS Logo" />
-</p>
+<div align="center">
+  <img src="https://github.com/VoicyOS.png" width="84" alt="VoicyOS Logo" />
+  <h1>VoicyOS</h1>
+  <p><strong>Write with your Voice.</strong></p>
+  <p>VoicyOS builds local-first, low-latency voice dictation and voice AI infrastructure across desktop and mobile.</p>
+  <p>
+    <a href="https://voicyos.com">Website</a> ·
+    <a href="https://linkedin.com/company/voicyos">LinkedIn</a> ·
+    <a href="mailto:info@voicyos.com">Email</a>
+  </p>
+</div>
 
-# VoicyOS
-
-**Write with your Voice.**
-
-**Write with your Voice.**
-
-VoicyOS builds local-first, low-latency voice dictation and voice AI infrastructure across desktop and mobile.
-
-[Website](https://voicyos.com) · [LinkedIn](https://linkedin.com/company/voicyos) · [Email](mailto:info@voicyos.com)
+---
 
 ---
 
