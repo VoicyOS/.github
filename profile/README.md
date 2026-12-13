@@ -6,6 +6,8 @@
 
 **Write with your Voice.**
 
+**Write with your Voice.**
+
 VoicyOS builds local-first, low-latency voice dictation and voice AI infrastructure across desktop and mobile.
 
 [Website](https://voicyos.com) · [LinkedIn](https://linkedin.com/company/voicyos) · [Email](mailto:info@voicyos.com)
