@@ -1,6 +1,7 @@
 <p align="left">
   <img src="https://github.com/VoicyOS.png" width="72" alt="VoicyOS Logo" />
 </p>
+
 # VoicyOS
 
 **Write with your Voice.**
