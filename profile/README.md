@@ -6,7 +6,7 @@
   <p>
     <a href="https://voicyos.com">Website</a> ·
     <a href="https://linkedin.com/company/voicyos">LinkedIn</a> ·
-    <a href="mailto:info@voicyos.com">Email</a>
+    <a href="mailto:hr@voicyos.com">Email</a>
   </p>
 </div>
 
@@ -31,4 +31,4 @@ We hire engineers who like working close to the metal and shipping production co
 - **Systems & Voice AI:** C++, Python, local model inference, real-time audio pipelines
 - **Backend & Infra:** TypeScript, Python, AWS, Docker
 
-Send your GitHub profile and 1–2 repositories you built to **[info@voicyos.com](mailto:info@voicyos.com)** or reach out on [LinkedIn](https://linkedin.com/company/voicyos).
+Send your GitHub profile and 1–2 repositories you built to **[hr@voicyos.com](mailto:hr@voicyos.com)** or reach out on [LinkedIn](https://linkedin.com/company/voicyos).
